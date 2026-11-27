@@ -80,7 +80,7 @@ function Home() {
         <img src={hero} alt="White performance coupe with black wheels" width={1920} height={1024} className="absolute inset-y-0 left-0 h-full w-full object-cover object-[15%_center] lg:w-[64%] lg:object-[0%_center]" />
         <div className="absolute inset-y-0 left-0 hidden w-[64%] bg-gradient-to-r from-transparent via-transparent to-secondary lg:block" />
         <div className="absolute inset-0 bg-background/40 lg:hidden" />
-        <div className="relative mx-auto grid min-h-[620px] max-w-7xl items-center px-4 py-16 lg:grid-cols-[1.05fr_1fr]">
+        <div className="relative mx-auto grid min-h-[620px] max-w-7xl items-center px-4 py-8 md:py-16 lg:grid-cols-[1.05fr_1fr]">
           <div className="hidden lg:block" />
           <div className="animate-rise">
             <div className="flex items-center gap-4">
@@ -98,7 +98,7 @@ function Home() {
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-foreground/80">
               Discover premium accessories, performance upgrades, interior enhancements and styling solutions designed to elevate every drive.
             </p>
-            <div className="mt-8 grid max-w-xl grid-cols-2 gap-y-6 sm:grid-cols-4">
+            <div className="mt-5 grid max-w-xl grid-cols-2 gap-y-4 sm:mt-8 sm:grid-cols-4 sm:gap-y-6">
               {heroFeatures.map((f, i) => (
                 <div key={i} className={`flex flex-col items-center text-center ${i > 0 ? "sm:border-l sm:border-foreground/15" : ""}`}>
                   <f.icon className="h-9 w-9 text-primary" strokeWidth={1.6} />
@@ -106,11 +106,11 @@ function Home() {
                 </div>
               ))}
             </div>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <Link to="/shop" className="group inline-flex items-center gap-3 bg-primary px-8 py-4 font-display text-lg font-bold uppercase text-primary-foreground shadow-[0_12px_30px_-12px_var(--primary)] hover:bg-primary-deep">
+            <div className="mt-6 flex flex-wrap gap-3 sm:mt-9">
+              <Link to="/shop" className="group inline-flex items-center gap-3 bg-primary px-6 py-3 font-display text-base font-bold uppercase text-primary-foreground shadow-[0_12px_30px_-12px_var(--primary)] hover:bg-primary-deep sm:px-8 sm:py-4 sm:text-lg">
                 Explore Accessories <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
               </Link>
-              <Link to="/connect" className="inline-flex items-center gap-3 border-2 border-foreground bg-background/60 px-6 py-4 font-display text-lg font-bold uppercase hover:bg-foreground hover:text-background">
+              <Link to="/connect" className="inline-flex items-center gap-3 border-2 border-foreground bg-background/60 px-5 py-3 font-display text-base font-bold uppercase hover:bg-foreground hover:text-background sm:px-6 sm:py-4 sm:text-lg">
                 <Bot className="h-5 w-5" /> Talk to Connect AI
               </Link>
             </div>
