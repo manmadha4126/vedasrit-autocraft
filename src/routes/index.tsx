@@ -85,7 +85,7 @@ function Home() {
           <div className="animate-rise">
             <div className="flex items-center gap-4">
               <span className="h-0.5 w-12 bg-primary" />
-              <span className="eyebrow text-foreground">Premium Automotive Accessories</span>
+              <span className="eyebrow font-bold text-foreground">Premium Automotive Accessories</span>
               <span className="hidden h-0.5 w-12 bg-primary sm:block" />
             </div>
             <h1 className="mt-5 font-display text-5xl font-bold leading-[0.95] tracking-tight md:text-6xl xl:text-[4.5rem]">
